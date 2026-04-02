@@ -57,6 +57,18 @@ $ npm run test:e2e
 $ npm run test:cov
 ```
 
+## .env format
+
+```bash
+NODE_ENV=development
+POLYMARKET_API_BASE=https://data-api.polymarket.com
+DEFAULT_LIMIT=25
+REQUEST_TIMEOUT_MS=15000
+PRIVATE_KEY=""  
+FUNDER_ADDRESS=""
+# POLYMARKET_API_CREDS={"key":"your key here...","secret":"your secret here...","passphrase":"your passphrase here..."}
+```
+
 ## Deployment
 
 When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
